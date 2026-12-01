@@ -11,7 +11,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 finance_datagen = { package = "finance-datagen", path = "./rust", version = "*" }
-pyo3 = { version = "0.30", features = ["abi3", "extension-module", "multiple-pymethods"] }
+pyo3 = { version = "0.30", features = ["abi3", "multiple-pymethods"] }
 # pyo3-arrow's `buffer_protocol` default feature requires `abi3-py311` or
 # non-abi3 builds; we target abi3-py310 so disable it. We pass Arrow data
 # via PyCapsule (PyArray / PyRecordBatch), not the Python buffer protocol.
